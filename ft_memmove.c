@@ -6,14 +6,14 @@
 /*   By: rmuthuku <raksha.muthukumar@42.tech>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/03 12:22:45 by rmuthuku         #+#    #+#              */
-/*   Updated: 2026/11/04 18:51:27 by rmuthuku        ###   ########.fr        */
+/*   Updated: 2026/11/10 08:43:53 by rmuthuku        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
 // Copy a specified number of bytes from one memory location to another
-// The two strings may overlap
+// The two memory locations may overlap
 // Make sure src is copied correctly before it's overwritten
 // Solution: if dest is stored before src, copy back to front
 

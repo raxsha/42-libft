@@ -6,47 +6,31 @@
 /*   By: rmuthuku <raksha.muthukumar@42.tech>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/03 12:22:45 by rmuthuku         #+#    #+#              */
-/*   Updated: 2026/11/05 12:24:11 by rmuthuku        ###   ########.fr        */
+/*   Updated: 2026/11/10 09:19:31 by rmuthuku        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-// searches len chars to find complete string 'needle' in 'haystack'
-
-static int	ft_is_needle(char *h_ptr, const char *needle)
-{
-	size_t	i;
-	char	*n_ptr;
-
-	i = 0;
-	n_ptr = (char *) needle;
-	while (n_ptr[i])
-	{
-		if (h_ptr[i] != n_ptr[i])
-			return (0);
-		i++;
-	}
-	return (1);
-}
+// searches `len` chars of `haystack` to find complete string `needle`
+// returns ptr to `haystack[index]` where `needle` begins
 
 char	*ft_strnstr(const char *haystack, const char *needle, size_t len)
 {
 	size_t	i;
-	size_t	n_len;
-	size_t	h_len;
-	char	*h_ptr;
+	size_t	j;
 
 	i = 0;
-	n_len = ft_strlen(needle);
-	h_len = ft_strlen(haystack);
-	h_ptr = (char *) haystack;
-	while ((i + n_len < len) && (i + n_len < h_len))
+	if (needle[0] == '\0')
+		return ((char *) haystack);
+	while (haystack[i] && i < len)
 	{
-		if (h_ptr[i] == needle[0])
+		j = 0;
+		while ((i + j < len) && haystack[i + j] && haystack[i + j] == needle[j])
 		{
-			if (ft_is_needle(h_ptr + i, needle))
-				return (h_ptr + i);
+			j++;
+			if (needle[j] == '\0')
+				return ((char *) haystack + i);
 		}
 		i++;
 	}

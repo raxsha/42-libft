@@ -6,13 +6,15 @@
 /*   By: rmuthuku <raksha.muthukumar@42.tech>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/03 12:22:45 by rmuthuku         #+#    #+#              */
-/*   Updated: 2026/11/05 12:48:17 by rmuthuku        ###   ########.fr        */
+/*   Updated: 2026/11/10 08:52:48 by rmuthuku        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-// if a given character is a lowercase letter, returns its uppercase
+// parses a string into an int
+// ignores leading whitespace and leading `+` (reads leading `-`)
+// stops at first non-digit
 
 static int	ft_isspace(int c)
 {

@@ -6,13 +6,13 @@
 /*   By: rmuthuku <raksha.muthukumar@42.tech>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/03 12:22:45 by rmuthuku         #+#    #+#              */
-/*   Updated: 2026/11/05 11:20:00 by rmuthuku        ###   ########.fr        */
+/*   Updated: 2026/11/10 08:50:46 by rmuthuku        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-// returns a pointer to the 1st block of memory which contains a specified value
+//searches `n` chars of `s` and returns ptr to first occurance of `c`
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {

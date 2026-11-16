@@ -6,28 +6,25 @@
 /*   By: rmuthuku <raksha.muthukumar@42.tech>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/03 12:22:45 by rmuthuku         #+#    #+#              */
-/*   Updated: 2026/11/05 10:59:08 by rmuthuku        ###   ########.fr        */
+/*   Updated: 2026/11/10 11:17:44 by rmuthuku        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
 // compares the first n characters of two strings
-// returns an integer indicating which one is greater (or 0 if match)
+// returns s1-s2 at the point of mismatch (or 0 if match)
 
 int	ft_strncmp(const char *s1, const char *s2, size_t n)
 {
 	size_t	i;
 
 	i = 0;
-	while (i < n - 1)
-	{
-		if (s1[i] == s2[i])
-			i++;
-		else
-			return (s1[i] - s2[i]);
-	}
-	return (0);
+	if (n == 0)
+		return (0);
+	while (s1[i] && s2[i] && s1[i] == s2[i] && i < n - 1)
+		i++;
+	return ((unsigned char) s1[i] - (unsigned char) s2[i]);
 }
 /*
 int	main(void)

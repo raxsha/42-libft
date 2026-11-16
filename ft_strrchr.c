@@ -6,7 +6,7 @@
 /*   By: rmuthuku <raksha.muthukumar@42.tech>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/03 12:22:45 by rmuthuku         #+#    #+#              */
-/*   Updated: 2026/11/04 17:08:08 by rmuthuku        ###   ########.fr        */
+/*   Updated: 2026/11/07 12:01:03 by rmuthuku        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,12 +20,12 @@ char	*ft_strrchr(const char *str, int c)
 	int	i;
 
 	i = (int) ft_strlen((char *) str);
-	if (c == '\0')
-		return ((char *) str + i);
-	while (i >= 0 && str[i] != c)
+	while (i >= 0)
+	{
+		if (str[i] == (char) c)
+			return ((char *) str + i);
 		i--;
-	if (c == str[i])
-		return ((char *) str + i);
+	}
 	return (NULL);
 }
 /*

@@ -6,13 +6,14 @@
 /*   By: rmuthuku <raksha.muthukumar@42.tech>      #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/11/03 12:22:45 by rmuthuku         #+#    #+#              */
-/*   Updated: 2026/11/05 11:36:07 by rmuthuku        ###   ########.fr        */
+/*   Updated: 2026/11/10 08:51:52 by rmuthuku        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-// compares n blocks of memory - if matched return 0
+// compares the first `n` characters at 2 locations in memory
+// returns s1-s2 at the point of mismatch (or 0 if match)
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
